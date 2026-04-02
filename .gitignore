@@ -1,0 +1,19 @@
+# Secrets
+server-config/firebase-service-account.json
+
+# Build outputs
+*.apk
+*.aab
+/build
+/app/build
+.gradle
+local.properties
+
+# IDE
+.idea
+*.iml
+.vscode
+
+# OS
+.DS_Store
+Thumbs.db
